@@ -60,7 +60,7 @@ public class MataKuliah {
 class Main {
     public static void main(String[] args) {
         // Membuat objek mata kuliah
-        MataKuliah mk1 = new MataKuliah("Pemrograman Web", "AA204", 3, "Ibu Darsih");
+        MataKuliah mk1 = new MataKuliah("Basis Data", "AA204", 3, "Ibu Darsih");
 
         // Menampilkan informasi mata kuliah
         mk1.tampilkanInfo();
